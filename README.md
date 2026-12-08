@@ -8,7 +8,7 @@
 
 ## 💼 Experience Highlights
 
-- **Intel** – *Pre-Silicon Verification Engineer Intern* (2026)
+- **Intel** – *Pre-Silicon Verification Engineer* (2026)
 - **Texas A&M University** – *Graduate Researcher & Teaching Assistant*
 - **Intel** – *IP Logic Design Engineer* (2024–2025)
 - **Siemens EDA** – *Design and Verification Engineer* (2023–2024)
